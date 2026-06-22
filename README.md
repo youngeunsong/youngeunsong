@@ -24,6 +24,7 @@ Here are some ideas to get you started:
 
 ### ICT06 인재개발원 구직 훈련 프로젝트
 - [맛침내](https://github.com/youngeunsong/ict06_mid_pj) - 중간 프로젝트. 지도 API 기반 맛집 프로젝트 개발.
+- [COREWORK](https://github.com/youngeunsong/ict06_team1_finalPJ) - 최종 프로젝트. AI를 활용한 스마트 그룹웨어 프로젝트 개발
 
 ### 📚 학습 기록
 - [코딩테스트](https://github.com/youngeunsong/coding_test) - 파이썬 코딩 테스트 대비 문제 풀기 
